@@ -1,0 +1,82 @@
+body {
+  background-color: #efcd9e;
+  color: #430606;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+.container{
+  max-width: 900px;
+  margin: 0 auto; /* centraliza o bloco na tela */
+
+}
+
+.topo{
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.menu{
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+.menu a{
+  color:rgb(6, 15, 149);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+}
+
+.vitrine{
+  display: flex;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+.cartao{
+  background-color: rgb(249, 187, 116);
+  border: 2px solid #550808;
+  border-radius: 12px;
+  padding: 20px;
+  width: 380px;
+  box-shadow: 0 6px 15px rgba(3, 50, 60, 0.6);
+}
+.foto-produto{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+footer{
+  text-align: center;
+  font-weight: bold; 
+  margin-top: 40px;
+}
+.botao{
+  color:rgb(199, 231, 232);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px; 
+  text-transform: uppercase;
+  background-color: rgb(192, 108, 44);
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+.botao:hover, .botao:focus{
+  background-color: rgb(199, 231, 232); 
+  color:rgb(192, 108, 44)
+}
+a:focus, .botton:focus{
+  outline: 4px solid rgb(88, 246, 233);
+  outline-offset: 3px;
+}
+h2{
+ text-align: center;
+}
